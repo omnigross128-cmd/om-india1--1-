@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1774266494523,
+    "name": "test product",
+    "category": "foam",
+    "description": "This is a test product designed to showcase our packaging capabilities. It is suitable for a wide range of applications and can be customized to meet specific needs. We use high-quality materials and advanced techniques to ensure durability and protection.",
+    "image": "/uploads/1774266492606-product-img6.png",
+    "features": [
+      "Here's a sample product entry for testing:",
+      "**Product Name:** Test Product",
+      "**Category:** Customized & Special",
+      "**Description:** This is a test product to ensure the product feature works as expected. It is designed for comprehensive testing of the product administration system.",
+      "**Key Features:**",
+      "*   For testing purposes only",
+      "*   Easy to use",
+      "*   Reliable",
+      "**Applications:**",
+      "*   Product feature testing",
+      "*   System validation"
+    ],
+    "applications": [
+      "Test Product Applications:",
+      "*   Protecting fragile items",
+      "*   Securing electronic devices",
+      "*   Preventing damage during transit",
+      "*   Ideal for cushioning various goods",
+      "*   Suitable for a wide range of industries"
+    ],
+    "isDynamic": true,
+    "createdAt": "2026-03-23T11:48:14.523Z"
+  }
+]
